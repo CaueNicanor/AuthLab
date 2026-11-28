@@ -52,7 +52,6 @@ A utilização de uma rede isolada permite realizar os estudos sem expor intenci
 ```text
 AuthLab/
 ├── README.md
-├── images/
 └── docs/
     ├── reconnaissance.md
     ├── dvwa-analysis.md
@@ -123,8 +122,6 @@ AuthLab/
 - [x] Documentação das recomendações de segurança.
 - [x] Análise de registros e eventos SSH.
 - [x] Configuração e validação do hardening SSH.
-- [ ] Organização final das evidências visuais.
-- [ ] Revisão final e publicação da entrega.
 
 ## 📖 Aprendizados
 
